@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#Navigation{
+    background: rgb(21, 104, 199);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px 10px 30px;
+    align-items: center;
+}
+
+
+#Navigation h1 .letre-logo{
+    font-size: 26px;
+    color:rgb(255, 57, 73);
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    align-items: center;
+    width: 30%;
+}
+
+ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+ul li a:hover {
+    background: white;
+    color: #1568c7;
+    border-radius: 10px;
+    padding: 5px 10px 5px 10px;
+    transition: 0.4s;
+}
+
+
+/* section - style */
+
+#section1{
+    background: rgba(57, 149, 255, 0.555);
+    height: 100vh;
+    padding: 19px;
+
+}
+
+.contenaire{
+    /* background: red; */
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white;
+    text-align: center;
+}
+
+.contenaire h1{
+    font-size: 32px;
+    margin-bottom: 25px; 
+}
+
+.contenaire p{
+    font-size: 18px;
+    font-weight: 100;
+}
+
+#demoButton{
+    background: rgb(255, 57, 73);
+    color: white;
+    border: none;
+    padding: 10px 20px 10px 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+#demoButton:hover{
+    background: white;
+    color: rgb(255, 57, 73);
+    transition: 0.4s;
+}
